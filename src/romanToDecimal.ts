@@ -18,6 +18,13 @@ export function romanToDecimal(roman: string): number {
     return ROMAN_VALUES[roman] || 0;
   }
   
-  return 0;
+  // For multiple characters, sum all values
+  let total = 0;
+  for (let i = 0; i < roman.length; i++) {
+    const value = ROMAN_VALUES[roman[i]] || 0;
+    total += value;
+  }
+  
+  return total;
 }
 
