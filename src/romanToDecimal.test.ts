@@ -29,5 +29,29 @@ describe('romanToDecimal', () => {
   it('should convert single symbol M to 1000', () => {
     expect(romanToDecimal('M')).toBe(1000);
   });
+
+  it('should convert II to 2', () => {
+    expect(romanToDecimal('II')).toBe(2);
+  });
+
+  it('should convert III to 3', () => {
+    expect(romanToDecimal('III')).toBe(3);
+  });
+
+  it('should convert VI to 6', () => {
+    expect(romanToDecimal('VI')).toBe(6);
+  });
+
+  it('should convert VII to 7', () => {
+    expect(romanToDecimal('VII')).toBe(7);
+  });
+
+  it('should convert VIII to 8', () => {
+    expect(romanToDecimal('VIII')).toBe(8);
+  });
+
+  it('should convert MMVI to 2006', () => {
+    expect(romanToDecimal('MMVI')).toBe(2006);
+  });
 });
 
