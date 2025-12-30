@@ -81,5 +81,41 @@ describe('romanToDecimal', () => {
   it('should convert MCMXLIV to 1944', () => {
     expect(romanToDecimal('MCMXLIV')).toBe(1944);
   });
+
+  it('should convert MCMIII to 1903', () => {
+    expect(romanToDecimal('MCMIII')).toBe(1903);
+  });
+
+  it('should convert XXXIX to 39', () => {
+    expect(romanToDecimal('XXXIX')).toBe(39);
+  });
+
+  it('should convert XIV to 14', () => {
+    expect(romanToDecimal('XIV')).toBe(14);
+  });
+
+  it('should convert XIX to 19', () => {
+    expect(romanToDecimal('XIX')).toBe(19);
+  });
+
+  it('should convert XLV to 45', () => {
+    expect(romanToDecimal('XLV')).toBe(45);
+  });
+
+  it('should convert XCIX to 99', () => {
+    expect(romanToDecimal('XCIX')).toBe(99);
+  });
+
+  it('should convert CDXLIV to 444', () => {
+    expect(romanToDecimal('CDXLIV')).toBe(444);
+  });
+
+  it('should convert DCCC to 800', () => {
+    expect(romanToDecimal('DCCC')).toBe(800);
+  });
+
+  it('should convert MMMCMXCIX to 3999', () => {
+    expect(romanToDecimal('MMMCMXCIX')).toBe(3999);
+  });
 });
 
