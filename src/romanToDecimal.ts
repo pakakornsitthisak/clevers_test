@@ -18,11 +18,24 @@ export function romanToDecimal(roman: string): number {
     return ROMAN_VALUES[roman] || 0;
   }
   
-  // For multiple characters, sum all values
+  // For multiple characters, process with subtraction logic
   let total = 0;
   for (let i = 0; i < roman.length; i++) {
-    const value = ROMAN_VALUES[roman[i]] || 0;
-    total += value;
+    const currentValue = ROMAN_VALUES[roman[i]] || 0;
+    
+    // Check if we need to subtract (smaller value before larger value)
+    if (i < roman.length - 1) {
+      const nextValue = ROMAN_VALUES[roman[i + 1]] || 0;
+      if (currentValue < nextValue) {
+        // Subtract current value from next value and add to total
+        total += (nextValue - currentValue);
+        i++; // Skip the next character since we've already processed it
+        continue;
+      }
+    }
+    
+    // Otherwise, add the current value
+    total += currentValue;
   }
   
   return total;
