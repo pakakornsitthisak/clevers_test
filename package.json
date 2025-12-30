@@ -1,0 +1,19 @@
+{
+  "name": "roman-numeral-converter",
+  "version": "1.0.0",
+  "description": "Roman Numeral to Decimal Converter using TDD",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "build": "tsc"
+  },
+  "keywords": ["roman", "numeral", "converter"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vitest": "^1.0.4"
+  }
+}
+
